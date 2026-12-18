@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hai-Long Nguyen</title>
+  <meta name="description" content="Hai-Long Nguyen — Undergraduate Researcher in Biomedical AI, ALS Transcriptomics, Generative Transport Models, and Machine Learning at PTIT, Hanoi." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+  <!-- Minimalist Header -->
+  <header class="navbar container">
+    <div class="brand-wrap">
+      <a id="author-name" href="./">Hai-Long Nguyen</a>
+      <span class="author-sub">Biomedical AI &amp; Computational Biology · DIS Lab, PTIT</span>
+    </div>
+
+    <div class="nav-right">
+      <nav aria-label="Primary navigation">
+        <ul class="navbar-ul">
+          <li><a href="#about-me">About</a><span class="nav-sep">/</span></li>
+          <li><a href="#selected-publications">Publications</a><span class="nav-sep">/</span></li>
+          <li><a href="assets/CV_Hai_Long_Nguyen.pdf" target="_blank" rel="noopener">CV</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-btn" id="theme-toggle" type="button" title="Toggle light / dark theme" aria-label="Toggle color theme">
+        <svg id="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg id="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="navbar-divider"></div>
+
+  <!-- Single-Column Narrative Main Content -->
+  <main class="container content">
+    <!-- About Me -->
+    <section class="section-block" id="about-me">
+      <div class="status-line">
+        <span class="status-dot"></span>
+        <span>4th-Year Data Engineering · Research Student at DIS Lab, PTIT</span>
+      </div>
+
+      <div class="avatar-halo">
+        <img class="profile-picture" src="assets/me.jpg" alt="Hai-Long Nguyen" />
+      </div>
+
+      <p>
+        Hi 👋! I am an undergraduate researcher specializing in
+        <strong>Machine Learning for Healthcare</strong>, <strong>Computational Biology</strong>,
+        and <strong>Generative Modeling</strong>. I am currently a fourth-year Data Engineering
+        student at the
+        <a href="https://ptit.edu.vn/en/" target="_blank" rel="noopener">Posts and Telecommunications Institute of Technology (PTIT)</a>
+        in Hanoi, Vietnam (GPA: 3.34/4.0), conducting research at the
+        <strong>Data and Intelligent Systems Laboratory (DIS Lab)</strong> since 2023.
+      </p>
+
+      <p>
+        Supervised by <a href="mailto:chaulh@ptit.edu.vn">Assoc. Prof. Hai-Chau Le</a> and
+        <a href="mailto:trinhnc@ptit.edu.vn">Assoc. Prof. Chien-Trinh Nguyen</a>, my work focuses
+        on trustworthy machine learning and generative frameworks for high-dimensional,
+        small-sample, and rare-disease biomedical data. A primary axis of my research targets
+        <strong>Amyotrophic Lateral Sclerosis (ALS)</strong>—spanning leakage-free blood
+        transcriptomic gene selection, subject-independent WGAN-GP augmentation for imbalanced
+        EEG classification, and benchmarking generative transport / flow-matching models on
+        single-nucleus RNA-seq motor neuron dynamics.
+      </p>
+
+      <p>
+        Earlier in my research, I developed blending and multi-level stacking ensemble models
+        and PCA compression pipelines for 12-lead ECG arrhythmia detection, and collaborated on
+        hybrid quantum–classical machine learning (QSVM) for cross-platform sepsis diagnosis.
+        My work has appeared in <em>Computers</em> (MDPI, Q2/Scopus) and international
+        conferences including <strong>SOICT</strong>, <strong>IEEE ATC</strong>,
+        <strong>IEEE RIVF</strong>, <strong>IEEE ICCE</strong>, and <strong>EAI INISCOM</strong>.
+      </p>
+
+      <!-- Sleek Social Link Pills -->
+      <div class="social-links" aria-label="Academic profiles and CV">
+        <a class="social-pill" href="https://scholar.google.com/citations?user=-qInEUEAAAAJ&hl=vi" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Scholar
+        </a>
+        <a class="social-pill" href="https://orcid.org/0009-0008-2008-464X" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 11v5"/><path d="M8 8h.01"/><path d="M12 16v-5h2a2.5 2.5 0 0 1 0 5h-2"/></svg>
+          ORCID
+        </a>
+        <a class="social-pill" href="https://github.com/longacci" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          GitHub
+        </a>
+        <a class="social-pill" href="https://www.linkedin.com/in/hai-long-nguyen-7071262a8/" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="social-pill cv-pill" href="assets/CV_Hai_Long_Nguyen.pdf" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          CV (PDF)
+        </a>
+      </div>
+
+      <!-- Compact Impact Strip -->
+      <div class="mini-metrics">
+        <div class="mini-metric">
+          <div class="mini-metric-num">10</div>
+          <div class="mini-metric-label">Published / Accepted</div>
+        </div>
+        <div class="mini-metric">
+          <div class="mini-metric-num">5</div>
+          <div class="mini-metric-label">First-Author Works</div>
+        </div>
+        <div class="mini-metric">
+          <div class="mini-metric-num">2</div>
+          <div class="mini-metric-label">Ongoing Manuscripts</div>
+        </div>
+        <div class="mini-metric">
+          <div class="mini-metric-num">3.34</div>
+          <div class="mini-metric-label">GPA · PTIT Data Eng.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. Research Interests -->
+    <section class="section-block" id="research-interests">
+      <div class="section-heading">
+        <span class="section-num">01.</span>
+        <h2>Research Interests</h2>
+      </div>
+      <p>
+        I am open to research collaborations, summer fellowships, and exchanges across
+        biomedical AI and generative modeling—feel free to <a href="#contact">reach out</a>.
+      </p>
+
+      <div class="interest-grid">
+        <div class="interest-item">
+          <div class="interest-title"><span class="interest-dot"></span>Generative Transport &amp; Single-Cell Dynamics</div>
+          <div class="interest-desc">Flow matching, unbalanced optimal transport, and mean-field Schrödinger bridges (WGCNA-CytoBridge, VGFM, WFR-FM, MMFM) on unpaired scRNA-seq/snRNA-seq.</div>
+        </div>
+        <div class="interest-item">
+          <div class="interest-title"><span class="interest-dot"></span>ALS Transcriptomics &amp; Biomarkers</div>
+          <div class="interest-desc">Leakage-free gene selection (LASSO, Boruta, LOCO, mRMR, MMPC, SES) and consensus blood biomarker discovery.</div>
+        </div>
+        <div class="interest-item">
+          <div class="interest-title"><span class="interest-dot"></span>Biomedical Signals &amp; Imbalanced AI</div>
+          <div class="interest-desc">Subject-independent WGAN-GP EEG augmentation (CNN–Transformer) and blending/stacking ensembles for 12-lead ECGs.</div>
+        </div>
+        <div class="interest-item">
+          <div class="interest-title"><span class="interest-dot"></span>Hybrid Quantum–Classical ML</div>
+          <div class="interest-desc">Parameterized quantum circuits &amp; QSVM kernels (Qiskit, PennyLane) for cross-platform sepsis detection.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Selected Publications -->
+    <section class="section-block" id="selected-publications">
+      <div class="section-heading">
+        <span class="section-num">02.</span>
+        <h2>Selected Publications</h2>
+      </div>
+
+      <div class="pub-list">
+        <!-- SOICT 2026 -->
+        <article class="pub">
+          <div class="pub-meta-top">
+            <span class="tag year">2026</span>
+            <span class="tag venue">SOICT 2026 · Springer</span>
+            <span class="tag first-author">First Author</span>
+          </div>
+          <h3 class="pub-title">
+            Task-Dependent Benchmarking of Generative Transport Models for Reconstructing ALS Motor Neuron Transcriptomic Dynamics
+          </h3>
+          <p class="pub-authors">
+            <strong>Hai-Long Nguyen</strong>, Khac-Tuan Nguyen, Nhat-Hai Nguyen, Hai-Chau Le
+          </p>
+          <p class="pub-venue">
+            15th International Symposium on Information and Communication Technology (SOICT 2026), Springer Nature
+          </p>
+          <div class="pub-result">
+            <span class="arrow">→</span>3,476 SOD1-G93A α-MN nuclei · MMFM fitted W₁ = 3.791 (P100) · VGFM best P100 interp. · CytoBridge best P125 extrap. · WFR-FM best mass recovery
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-soict26">Abstract</button>
+            <button type="button" class="pub-action-btn" data-toggle="fig-soict26">Figures (2)</button>
+            <button type="button" class="pub-action-btn" data-copy-bib="soict26">Copy BibTeX</button>
+          </div>
+          <div class="pub-drawer" id="abs-soict26">
+            Reconstructing motor neuron population dynamics from unpaired single-nucleus RNA sequencing data provides a framework for characterizing transcriptomic changes during ALS progression. We conduct a unified, task-separated evaluation of four generative transport formulations—VGFM, WFR-FM, MMFM, and CytoBridge—using 3,476 alpha motor neuron nuclei obtained from SOD1-G93A mice at P65, P100, and P125. Rather than declaring a single universal winner, scoring fitted-stage reconstruction, temporal interpolation, forward extrapolation, and relative-mass recovery separately translates into concrete, task-specific model selection guidance.
+          </div>
+          <div class="pub-drawer" id="fig-soict26">
+            <div class="fig-pair">
+              <div class="fig-thumb" data-lightbox-src="assets/figures/soict2026_wfrfm_growth.png" data-lightbox-title="WFR-FM Learned Mass Growth Field g(x, t) — SOICT 2026">
+                <img src="assets/figures/soict2026_wfrfm_growth.png" alt="WFR-FM mass growth along reconstructed trajectories" loading="lazy" />
+                <div class="fig-thumb-cap">WFR-FM mass growth g(x, t) in PCA space (click to zoom)</div>
+              </div>
+              <div class="fig-thumb" data-lightbox-src="assets/figures/soict2026_flowchart.png" data-lightbox-title="Task-Separated Generative Transport Benchmarking Workflow — SOICT 2026">
+                <img src="assets/figures/soict2026_flowchart.png" alt="SOICT 2026 benchmarking pipeline flowchart" loading="lazy" />
+                <div class="fig-thumb-cap">Nucleus-level split &amp; task-separated workflow (click to zoom)</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ATC 2026 -->
+        <article class="pub">
+          <div class="pub-meta-top">
+            <span class="tag year">2026</span>
+            <span class="tag venue">IEEE ATC 2026</span>
+            <span class="tag first-author">First Author</span>
+          </div>
+          <h3 class="pub-title">
+            Subject-Independent WGAN-GP Augmentation for Minority-Class ALS Detection in Imbalanced EEG Classification
+          </h3>
+          <p class="pub-authors">
+            <strong>Hai-Long Nguyen</strong>, Chien-Trinh Nguyen, Hai-Chau Le
+          </p>
+          <p class="pub-venue">
+            2026 International Conference on Advanced Technologies for Communications (ATC 2026), IEEE
+          </p>
+          <div class="pub-result">
+            <span class="arrow">→</span>Leakage-free CNN–Transformer (r = 0.50): ROC-AUC 97.66% → 98.43% · PR-AUC 90.28% → 94.41% · Recall 89.49% → 96.38%
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-atc26">Abstract</button>
+            <button type="button" class="pub-action-btn" data-copy-bib="atc26">Copy BibTeX</button>
+          </div>
+          <div class="pub-drawer" id="abs-atc26">
+            Investigates whether WGAN-GP synthetic EEG window augmentation improves minority-class ALS detection under a strictly subject-independent train/validation/test protocol with a fixed CNN–Transformer classifier. Moderate augmentation (r = 0.50) improved test ROC-AUC from 97.662% to 98.429%, PR-AUC from 90.277% to 94.410%, and minority-class recall from 89.486% to 96.383%.
+          </div>
+        </article>
+
+        <!-- MDPI Computers 2024 -->
+        <article class="pub">
+          <div class="pub-meta-top">
+            <span class="tag year">2024</span>
+            <span class="tag venue">MDPI Computers · Q2 / Scopus</span>
+            <span class="tag first-author">First Author</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://doi.org/10.3390/computers13120316" target="_blank" rel="noopener">
+              Blending Ensemble Learning Model for 12-Lead Electrocardiogram-Based Arrhythmia Classification
+            </a>
+          </h3>
+          <p class="pub-authors">
+            <strong>Hai-Long Nguyen</strong>, Van-Su Pham, Hai-Chau Le
+          </p>
+          <p class="pub-venue">
+            <em>Computers</em>, 2024, 13(12), 316 — SCIMAGO Q2 / Scopus
+          </p>
+          <div class="pub-result">
+            <span class="arrow">→</span>96.48% accuracy · SFS &amp; meta-feature augmentation across 7 ML models with tuned LR meta-learner
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-comp24">Abstract</button>
+            <button type="button" class="pub-action-btn" data-copy-bib="comp24">Copy BibTeX</button>
+            <a class="pub-action-btn primary-link" href="https://doi.org/10.3390/computers13120316" target="_blank" rel="noopener">DOI ↗</a>
+          </div>
+          <div class="pub-drawer" id="abs-comp24">
+            Presents a blending ensemble framework for multi-class 12-lead ECG arrhythmia classification using sequential forward selection and meta-feature augmentation over seven base learners, paired with a Logistic Regression meta-model optimized via k-fold grid search to achieve 96.48% classification accuracy.
+          </div>
+        </article>
+
+        <!-- SOICT 2025 -->
+        <article class="pub">
+          <div class="pub-meta-top">
+            <span class="tag year">2025</span>
+            <span class="tag venue">SOICT 2025 · Springer</span>
+            <span class="tag">Quantum ML</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://doi.org/10.1007/978-981-92-2590-3_3" target="_blank" rel="noopener">
+              A Hybrid Quantum-Classical Machine Learning Framework for Robust Sepsis Detection Utilizing Immune Gene Signatures
+            </a>
+          </h3>
+          <p class="pub-authors">
+            Phuong-Thao Vu, Thi-Hanh Nguyen, <strong>Hai-Long Nguyen</strong>, Hai-Chau Le
+          </p>
+          <p class="pub-venue">
+            14th International Symposium on Information and Communication Technology (SOICT 2025), Springer
+          </p>
+          <div class="pub-result">
+            <span class="arrow">→</span>QSVM Accuracy up to 99.42% · Sensitivity 99.79% · F1 99.69% across 3 cross-platform microarray cohorts
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-soict25">Abstract</button>
+            <button type="button" class="pub-action-btn" data-copy-bib="soict25">Copy BibTeX</button>
+            <a class="pub-action-btn primary-link" href="https://doi.org/10.1007/978-981-92-2590-3_3" target="_blank" rel="noopener">DOI ↗</a>
+          </div>
+          <div class="pub-drawer" id="abs-soict25">
+            Introduces a hybrid quantum–classical ML framework encoding immune-related gene signatures into a parameterized quantum circuit for Quantum Support Vector Machine (QSVM) classification across Affymetrix U133, AgilentV2, and AffyU219 cohorts, outperforming XGBoost and classical SVM.
+          </div>
+        </article>
+
+        <!-- RIVF 2025 -->
+        <article class="pub">
+          <div class="pub-meta-top">
+            <span class="tag year">2025</span>
+            <span class="tag venue">IEEE RIVF 2025</span>
+            <span class="tag first-author">First Author</span>
+          </div>
+          <h3 class="pub-title">
+            <a href="https://doi.org/10.1109/rivf68649.2025.11365068" target="_blank" rel="noopener">
+              Advanced Gene Selection Methods for Machine Learning-Based Amyotrophic Lateral Sclerosis Diagnosis
+            </a>
+          </h3>
+          <p class="pub-authors">
+            <strong>Hai-Long Nguyen</strong>, Dinh-Quan Dang, Hai-Chau Le
+          </p>
+          <p class="pub-venue">
+            2025 IEEE RIVF International Conference on Computing and Communication Technologies (RIVF 2025)
+          </p>
+          <div class="pub-result">
+            <span class="arrow">→</span>Hybrid RF + SES + SFFS · Compact 38-gene signature · XGBoost Test AUC 92.03%, Accuracy 86.26%
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-rivf25">Abstract</button>
+            <button type="button" class="pub-action-btn" data-copy-bib="rivf25">Copy BibTeX</button>
+            <a class="pub-action-btn primary-link" href="https://doi.org/10.1109/rivf68649.2025.11365068" target="_blank" rel="noopener">DOI ↗</a>
+          </div>
+          <div class="pub-drawer" id="abs-rivf25">
+            Benchmarks constraint-based Statistically Equivalent Signatures (SES), Random Forest ranking, and a novel hybrid RF–SES + SFFS pipeline for blood-based ALS diagnosis, yielding a 38-gene signature achieving 92.03% AUC and 86.26% accuracy with XGBoost.
+          </div>
+        </article>
+      </div>
+
+      <!-- Expandable Other Publications Accordion -->
+      <details class="other-pubs">
+        <summary>
+          <span class="summary-left">
+            <svg class="summary-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            <span>Other Publications</span>
+          </span>
+          <span class="summary-count">5 papers · click to expand</span>
+        </summary>
+
+        <div class="pub-list">
+          <!-- EAI INISCOM 2026 -->
+          <article class="pub">
+            <div class="pub-meta-top">
+              <span class="tag year">2026</span>
+              <span class="tag venue">EAI INISCOM 2026 · Springer LNICST 724</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.1007/978-3-032-44094-5_13" target="_blank" rel="noopener">
+                Machine Learning-Based ALS Diagnosis Using a Multi-Stage Gene Selection on Gene Expression Data
+              </a>
+            </h3>
+            <p class="pub-authors">Dinh-Quan Dang, <strong>Hai-Long Nguyen</strong>, Hai-Chau Le</p>
+            <p class="pub-venue">12th EAI International Conference on Industrial Networks and Intelligent Systems (INISCOM 2026)</p>
+            <div class="pub-result"><span class="arrow">→</span>21,029 → 27 core genes (DEGs–mRMR–MMPC + SFFS) · SVM AUC 87.63%, Sensitivity 86.55%</div>
+            <div class="pub-actions">
+              <button type="button" class="pub-action-btn" data-copy-bib="iniscom26">Copy BibTeX</button>
+              <a class="pub-action-btn primary-link" href="https://doi.org/10.1007/978-3-032-44094-5_13" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </article>
+
+          <!-- JSTIC 2025 Stacking -->
+          <article class="pub">
+            <div class="pub-meta-top">
+              <span class="tag year">2025</span>
+              <span class="tag venue">JSTIC · Journal</span>
+            </div>
+            <h3 class="pub-title">Multi-Level Stacking Ensemble Learning for Enhanced ECG-Based Arrhythmia Detection</h3>
+            <p class="pub-authors">Huu-Cam Nguyen, Thu-Trang T. Nguyen, <strong>Hai-Long Nguyen</strong>, Ngoc-Anh T. Phung, Anh-Thu Pham</p>
+            <p class="pub-venue"><em>Journal of Science and Technology on Information and Communications</em>, 2025</p>
+            <div class="pub-result"><span class="arrow">→</span>&gt;97% classification accuracy · 6 diverse base learners + Logistic Regression meta-model</div>
+            <div class="pub-actions">
+              <button type="button" class="pub-action-btn" data-copy-bib="jstic25a">Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- JSTIC 2025 PCA -->
+          <article class="pub">
+            <div class="pub-meta-top">
+              <span class="tag year">2025</span>
+              <span class="tag venue">JSTIC · Journal</span>
+            </div>
+            <h3 class="pub-title">ECG-Based Arrhythmia Classification with Principal Component Analysis and Machine Learning</h3>
+            <p class="pub-authors">Huu-Cam Nguyen, <strong>Hai-Long Nguyen</strong>, Hai-Chau Le, Nhat-Thang Le</p>
+            <p class="pub-venue"><em>Journal of Science and Technology on Information and Communications</em>, 2025</p>
+            <div class="pub-result"><span class="arrow">→</span>~96% accuracy on 10,646 patients (12-lead ECG) with PCA dimensionality reduction</div>
+            <div class="pub-actions">
+              <button type="button" class="pub-action-btn" data-copy-bib="jstic25b">Copy BibTeX</button>
+            </div>
+          </article>
+
+          <!-- RIVF 2024 -->
+          <article class="pub">
+            <div class="pub-meta-top">
+              <span class="tag year">2024</span>
+              <span class="tag venue">IEEE RIVF 2024</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.1109/rivf64335.2024.11009073" target="_blank" rel="noopener">
+                Blending Ensemble Learning for Enhanced Arrhythmia Classification Utilizing 12-Lead ECGs
+              </a>
+            </h3>
+            <p class="pub-authors">Hai-Chau Le, <strong>Hai-Long Nguyen</strong>, Huu-Cam Nguyen, Quy-Nam Tran, Chien-Trinh Nguyen</p>
+            <p class="pub-venue">2024 IEEE RIVF International Conference on Computing and Communication Technologies (RIVF 2024)</p>
+            <div class="pub-result"><span class="arrow">→</span>Up to 97.2% accuracy · 6 base estimators combined via interpretable Logistic Regression meta-model</div>
+            <div class="pub-actions">
+              <button type="button" class="pub-action-btn" data-copy-bib="rivf24">Copy BibTeX</button>
+              <a class="pub-action-btn primary-link" href="https://doi.org/10.1109/rivf64335.2024.11009073" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </article>
+
+          <!-- ICCE 2024 -->
+          <article class="pub">
+            <div class="pub-meta-top">
+              <span class="tag year">2024</span>
+              <span class="tag venue">IEEE ICCE 2024</span>
+              <span class="tag first-author">First Author</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://doi.org/10.1109/icce62051.2024.10634725" target="_blank" rel="noopener">
+                Exploiting Machine Learning and Gene Expression Analysis in Amyotrophic Lateral Sclerosis Diagnosis
+              </a>
+            </h3>
+            <p class="pub-authors"><strong>Hai-Long Nguyen</strong>, Duc-Long Vu, Hai-Chau Le</p>
+            <p class="pub-venue">2024 IEEE International Conference on Communications and Electronics (ICCE 2024)</p>
+            <div class="pub-result"><span class="arrow">→</span>20-gene signature (MMPC + SFFS + Ridge ranking) · SVM AUC 91.11%, Accuracy 88.30%</div>
+            <div class="pub-actions">
+              <button type="button" class="pub-action-btn" data-copy-bib="icce24">Copy BibTeX</button>
+              <a class="pub-action-btn primary-link" href="https://doi.org/10.1109/icce62051.2024.10634725" target="_blank" rel="noopener">DOI ↗</a>
+            </div>
+          </article>
+        </div>
+      </details>
+    </section>
+
+    <!-- 03. Ongoing Research -->
+    <section class="section-block" id="ongoing-research">
+      <div class="section-heading">
+        <span class="section-num">03.</span>
+        <h2>Ongoing Research</h2>
+      </div>
+      <p>Active manuscripts currently in preparation on single-cell generative trajectory inference and blood-based ALS biomarker discovery:</p>
+
+      <div class="pub-list">
+        <article class="pub ongoing">
+          <div class="pub-meta-top">
+            <span class="tag year">2026</span>
+            <span class="tag ongoing-tag">In Preparation</span>
+            <span class="tag first-author">Solo Author</span>
+            <span class="tag">WGCNA-CytoBridge</span>
+          </div>
+          <h3 class="pub-title">
+            Gene Co-Expression Manifold Priors for Unbalanced Mean-Field Schrödinger Bridges in Single-Cell Trajectory Inference
+          </h3>
+          <p class="pub-authors"><strong>Hai-Long Nguyen</strong></p>
+          <div class="pub-result">
+            <span class="arrow">→</span>50D EB 3-seed W₁ = 9.978 (All-Timepoint 8.858, 3/3 wins) · 2,000-gene SOD1-ALS vs. 19× nulls: ModW₁ 0.962 (q = 0.0074), Energy Dist. −6.7% (p = 0.0040), 12 ALS markers (p = 0.00028)
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-ms-wgcna">Abstract</button>
+          </div>
+          <div class="pub-drawer" id="abs-ms-wgcna">
+            Introduces <strong>WGCNA-CytoBridge</strong>, anchoring Unbalanced Mean-Field Schrödinger Bridge (UMFSB) dynamics to a training-only Weighted Gene Co-expression Network Analysis (WGCNA) manifold projection C ∈ ℝ<sup>M×d</sup>, paired with a cutoff-normalized C<sup>1</sup>-envelope interaction potential, a dimension-free empirical Fokker–Planck proxy (for d &gt; 32), Moore–Penrose (C<sup>+</sup>) dual-pathway drift/growth, and growth-decoupled residual kinetic regularization. On 50D Embryoid Body trajectories, WGCNA-CytoBridge achieves a 3-seed mean W₁ of 9.978 ± 0.022 (winning 3/3 seeds on All-Timepoint matching at 8.858 and Hold-out t = 1 at 9.511). Directly in 2,000-gene SOD1-G93A motor neurons (n = 5 seeds vs. 19 random-module nulls), it improves geometry even at zero module loss (ω<sub>mod</sub> = 0, p = 0.018), mitigates variance collapse across ambient Energy Distance and 1,605 unassigned genes (p = 0.0040), and significantly outperforms Radial and nulls on ModW₁ (0.962 vs. 1.040, BH-FDR q = 0.0074), Top-100 DE genes (p = 0.0020), and 12 curated ALS markers (p = 0.00028).
+          </div>
+        </article>
+
+        <article class="pub ongoing">
+          <div class="pub-meta-top">
+            <span class="tag year">2026</span>
+            <span class="tag ongoing-tag">In Preparation</span>
+            <span class="tag first-author">First Author</span>
+          </div>
+          <h3 class="pub-title">
+            WGAN-GP Data Augmentation and Cross-Classifier Feature Selection Identify Blood Biomarkers for ALS Diagnosis
+          </h3>
+          <p class="pub-authors"><strong>Hai-Long Nguyen</strong>, Hai-Chau Le</p>
+          <div class="pub-result">
+            <span class="arrow">→</span>DNN Test ROC-AUC 93.61% · PR-AUC 90.74% · C2ST RF Acc 0.5288 · 10-gene consensus panel (ABCA1, PLAGL2, SLC25A20, NDUFA12, CATSPER2)
+          </div>
+          <div class="pub-actions">
+            <button type="button" class="pub-action-btn" data-toggle="abs-ms1">Abstract</button>
+          </div>
+          <div class="pub-drawer" id="abs-ms1">
+            Integrates WGAN-GP transcriptomic augmentation with per-model two-stage LASSO–LOCO feature selection across harmonized whole-blood cohorts GSE112676 and GSE112680 (2,437 DEGs). Intersecting signatures across five classifiers yields a biologically enriched 10-gene consensus panel linked to lipid transport, mitochondrial respiratory chain function, and calcium channel activity.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04. Academic Training & Honors -->
+    <section class="section-block" id="training-honors">
+      <div class="section-heading">
+        <span class="section-num">04.</span>
+        <h2>Training, Presentations &amp; Honors</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <span class="timeline-title">Vietnam Summer School of Science (VSSS 2026)</span>
+            <span class="timeline-year">2026</span>
+          </div>
+          <div class="timeline-sub">Participant &amp; Poster Presenter · ICISE, Quy Nhon, Vietnam</div>
+          <p class="timeline-desc">Selected participant presenting research on computational biomedical modeling at the International Centre for Interdisciplinary Science and Education.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <span class="timeline-title">Second Prize — National Student Science &amp; Technology Award</span>
+            <span class="timeline-year">2025</span>
+          </div>
+          <div class="timeline-sub">Ministry of Education and Training, Vietnam</div>
+          <p class="timeline-desc">Recognized nationally in the Science and Technology Award for Students in Higher Education Institutions.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <span class="timeline-title">Australia–Vietnam Strategic Technologies Symposium &amp; Research School</span>
+            <span class="timeline-year">2025</span>
+          </div>
+          <div class="timeline-sub">Exclusive Scholarship Recipient &amp; Poster Presenter · PTIT, Hanoi</div>
+          <p class="timeline-desc">Presented poster <em>“Leveraging Machine Learning and Gene Expression Data for Improved Diagnosis of Amyotrophic Lateral Sclerosis”</em>.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <span class="timeline-title">Excellent Student Scholarship (3 Consecutive Years)</span>
+            <span class="timeline-year">2023 – 2025</span>
+          </div>
+          <div class="timeline-sub">Posts and Telecommunications Institute of Technology (PTIT), Hanoi</div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-head">
+            <span class="timeline-title">Award for Excellent Scientific Research Project</span>
+            <span class="timeline-year">2024</span>
+          </div>
+          <div class="timeline-sub">Posts and Telecommunications Institute of Technology (PTIT), Hanoi</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Technical Skills -->
+    <section class="section-block" id="skills">
+      <div class="section-heading">
+        <span class="section-num">05.</span>
+        <h2>Technical Skills</h2>
+      </div>
+
+      <div class="skills-box">
+        <div class="skill-row">
+          <span class="skill-cat">Languages</span>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C++</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-cat">ML &amp; Quantum</span>
+          <div class="skill-tags">
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">Keras</span>
+            <span class="skill-tag">scikit-learn</span>
+            <span class="skill-tag">Qiskit</span>
+            <span class="skill-tag">PennyLane</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Pandas</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-cat">Research Tooling</span>
+          <div class="skill-tags">
+            <span class="skill-tag">LaTeX</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Jupyter Notebook</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. Contact -->
+    <section class="section-block" id="contact">
+      <div class="section-heading">
+        <span class="section-num">06.</span>
+        <h2>Contact</h2>
+      </div>
+
+      <div class="contact-box">
+        <div class="contact-email-row">
+          <div>
+            <div style="font-size:13px; color:var(--text-muted); margin-bottom:2px;">You can reach me directly at:</div>
+            <a class="email-mono" href="mailto:longnh.b23kd038@stu.ptit.edu.vn">longnh.b23kd038 [at] stu.ptit.edu.vn</a>
+          </div>
+          <button type="button" class="copy-btn" id="copy-email-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            Copy Email
+          </button>
+        </div>
+
+        <p class="refs-mini">
+          <strong>Academic References:</strong>
+          Assoc. Prof. Hai-Chau Le (Head of Dept. of Data Engineering &amp; DIS Lab, PTIT — <a href="mailto:chaulh@ptit.edu.vn">chaulh@ptit.edu.vn</a>) ·
+          Assoc. Prof. Chien-Trinh Nguyen (Vice Dean of Telecommunications Faculty I, PTIT — <a href="mailto:trinhnc@ptit.edu.vn">trinhnc@ptit.edu.vn</a>).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Hai-Long Nguyen · DIS Lab, PTIT</span>
+    <span>
+      <a href="https://github.com/longacci" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://scholar.google.com/citations?user=-qInEUEAAAAJ&hl=vi" target="_blank" rel="noopener">Scholar</a> ·
+      <a href="https://orcid.org/0009-0008-2008-464X" target="_blank" rel="noopener">ORCID</a>
+    </span>
+  </footer>
+
+  <!-- Lightbox Modal for Research Figures -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-card">
+      <div class="lightbox-top">
+        <h3 class="lightbox-title" id="lightbox-title">Figure</h3>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close figure">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const BIBTEX = {
+        soict26: `@inproceedings{nguyen2026taskdependent,\n  author    = {Nguyen, Hai-Long and Nguyen, Khac-Tuan and Nguyen, Nhat-Hai and Le, Hai-Chau},\n  title     = {Task-Dependent Benchmarking of Generative Transport Models for Reconstructing ALS Motor Neuron Transcriptomic Dynamics},\n  booktitle = {Proceedings of the 15th International Symposium on Information and Communication Technology (SOICT 2026)},\n  publisher = {Springer Nature},\n  year      = {2026}\n}`,
+        atc26: `@inproceedings{nguyen2026wgangp_eeg,\n  author    = {Nguyen, Hai-Long and Nguyen, Chien-Trinh and Le, Hai-Chau},\n  title     = {Subject-Independent WGAN-GP Augmentation for Minority-Class ALS Detection in Imbalanced EEG Classification},\n  booktitle = {2026 International Conference on Advanced Technologies for Communications (ATC)},\n  publisher = {IEEE},\n  year      = {2026}\n}`,
+        comp24: `@article{nguyen2024blending_computers,\n  author  = {Nguyen, Hai-Long and Pham, Van-Su and Le, Hai-Chau},\n  title   = {Blending Ensemble Learning Model for 12-Lead Electrocardiogram-Based Arrhythmia Classification},\n  journal = {Computers},\n  volume  = {13},\n  number  = {12},\n  pages   = {316},\n  year    = {2024},\n  doi     = {10.3390/computers13120316}\n}`,
+        soict25: `@inproceedings{vu2025quantum_sepsis,\n  author    = {Vu, Phuong-Thao and Nguyen, Thi-Hanh and Nguyen, Hai-Long and Le, Hai-Chau},\n  title     = {A Hybrid Quantum-Classical Machine Learning Framework for Robust Sepsis Detection Utilizing Immune Gene Signatures},\n  booktitle = {Proceedings of the 14th International Symposium on Information and Communication Technology (SOICT 2025)},\n  publisher = {Springer},\n  year      = {2025},\n  doi       = {10.1007/978-981-92-2590-3_3}\n}`,
+        rivf25: `@inproceedings{nguyen2025rivf_als,\n  author    = {Nguyen, Hai-Long and Dang, Dinh-Quan and Le, Hai-Chau},\n  title     = {Advanced Gene Selection Methods for Machine Learning-Based Amyotrophic Lateral Sclerosis Diagnosis},\n  booktitle = {2025 RIVF International Conference on Computing and Communication Technologies (RIVF)},\n  publisher = {IEEE},\n  year      = {2025},\n  doi       = {10.1109/rivf68649.2025.11365068}\n}`,
+        iniscom26: `@inproceedings{dang2026iniscom,\n  author    = {Dang, Dinh-Quan and Nguyen, Hai-Long and Le, Hai-Chau},\n  title     = {Machine Learning-Based ALS Diagnosis Using a Multi-Stage Gene Selection on Gene Expression Data},\n  booktitle = {EAI INISCOM 2026, LNICST 724},\n  publisher = {Springer Nature},\n  year      = {2026},\n  doi       = {10.1007/978-3-032-44094-5_13}\n}`,
+        jstic25a: `@article{nguyen2025stacking_ecg,\n  author  = {Nguyen, Huu-Cam and Nguyen, Thu-Trang T. and Nguyen, Hai-Long and Phung, Ngoc-Anh T. and Pham, Anh-Thu},\n  title   = {Multi-Level Stacking Ensemble Learning for Enhanced ECG-Based Arrhythmia Detection},\n  journal = {Journal of Science and Technology on Information and Communications},\n  year    = {2025}\n}`,
+        jstic25b: `@article{nguyen2025pca_ecg,\n  author  = {Nguyen, Huu-Cam and Nguyen, Hai-Long and Le, Hai-Chau and Le, Nhat-Thang},\n  title   = {ECG-Based Arrhythmia Classification with Principal Component Analysis and Machine Learning},\n  journal = {Journal of Science and Technology on Information and Communications},\n  year    = {2025}\n}`,
+        rivf24: `@inproceedings{le2024rivf_blending,\n  author    = {Le, Hai-Chau and Nguyen, Hai-Long and Nguyen, Huu-Cam and Tran, Quy-Nam and Nguyen, Chien-Trinh},\n  title     = {Blending Ensemble Learning for Enhanced Arrhythmia Classification Utilizing 12-Lead ECGs},\n  booktitle = {2024 RIVF International Conference on Computing and Communication Technologies (RIVF)},\n  publisher = {IEEE},\n  year      = {2024},\n  doi       = {10.1109/rivf64335.2024.11009073}\n}`,
+        icce24: `@inproceedings{nguyen2024icce_als,\n  author    = {Nguyen, Hai-Long and Vu, Duc-Long and Le, Hai-Chau},\n  title     = {Exploiting Machine Learning and Gene Expression Analysis in Amyotrophic Lateral Sclerosis Diagnosis},\n  booktitle = {2024 IEEE International Conference on Communications and Electronics (ICCE)},\n  publisher = {IEEE},\n  year      = {2024},\n  doi       = {10.1109/icce62051.2024.10634725}\n}`
+      };
+
+      const toast = document.getElementById("toast");
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove("show"), 2000);
+      }
+
+      async function copyText(text, msg) {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          showToast(msg);
+        } catch {
+          showToast(msg);
+        }
+      }
+
+      // Theme persistence
+      const sun = document.getElementById("icon-sun");
+      const moon = document.getElementById("icon-moon");
+      function applyTheme(t) {
+        document.documentElement.setAttribute("data-theme", t);
+        localStorage.setItem("hln_theme", t);
+        sun.style.display = t === "dark" ? "block" : "none";
+        moon.style.display = t === "dark" ? "none" : "block";
+      }
+      applyTheme(localStorage.getItem("hln_theme") || "light");
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme");
+        applyTheme(cur === "dark" ? "light" : "dark");
+      });
+
+      // Reading progress bar
+      const bar = document.getElementById("read-progress");
+      window.addEventListener("scroll", () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + "%" : "0%";
+      }, { passive: true });
+
+      // Inline Abstract / Figures drawers
+      document.querySelectorAll("[data-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = document.getElementById(btn.getAttribute("data-toggle"));
+          if (target) target.classList.toggle("open");
+        });
+      });
+
+      // 1-click BibTeX copy
+      document.querySelectorAll("[data-copy-bib]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const bib = BIBTEX[btn.getAttribute("data-copy-bib")];
+          if (bib) copyText(bib, "Copied BibTeX to clipboard");
+        });
+      });
+
+      // 1-click Email copy
+      document.getElementById("copy-email-btn").addEventListener("click", () => {
+        copyText("longnh.b23kd038@stu.ptit.edu.vn", "Copied email address");
+      });
+
+      // Figure Lightbox
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lightbox-img");
+      const lbTitle = document.getElementById("lightbox-title");
+      document.querySelectorAll("[data-lightbox-src]").forEach((el) => {
+        el.addEventListener("click", () => {
+          lbImg.src = el.getAttribute("data-lightbox-src");
+          lbTitle.textContent = el.getAttribute("data-lightbox-title") || "Research Figure";
+          lb.classList.add("open");
+        });
+      });
+      function closeLb() { lb.classList.remove("open"); }
+      document.getElementById("lightbox-close").addEventListener("click", closeLb);
+      lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLb(); });
+    })();
+  </script>
+</body>
+</html>
